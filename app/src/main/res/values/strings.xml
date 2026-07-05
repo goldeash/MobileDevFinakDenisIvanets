@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">My Plants</string>
+
+    <string name="title_plant_list">My Plants</string>
+    <string name="title_new_plant">New plant</string>
+    <string name="title_edit_plant">Edit plant</string>
+
+    <string name="empty_list_message">No plants yet.\nTap “+” to add your first one.</string>
+    <string name="add_plant">Add plant</string>
+    <string name="navigate_back">Back</string>
+
+    <string name="plant_type">Plant type</string>
+    <string name="plant_type_regular">Regular plant</string>
+    <string name="plant_type_succulent">Succulent/cactus</string>
+
+    <string name="field_name">Name</string>
+    <string name="field_species">Species/variety</string>
+    <string name="field_location">Location at home</string>
+    <string name="field_watering_interval">Watering frequency (every N days)</string>
+    <string name="field_last_watered">Last watered date</string>
+    <string name="field_needs_misting">Needs misting</string>
+    <string name="field_winter_dormancy">Needs winter dormancy</string>
+    <string name="field_note">Note</string>
+
+    <string name="detail_watering_interval">Watering frequency</string>
+    <string name="detail_watering_status">Watering status</string>
+    <string name="watering_every_days">Every %1$d days</string>
+    <string name="watering_in_days">Water in %1$d days</string>
+    <string name="watering_due">Time to water!</string>
+
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="delete_dialog_title">Delete plant?</string>
+    <string name="delete_dialog_message">“%1$s” will be deleted permanently.</string>
+
+    <string name="error_name_required">Enter a name</string>
+    <string name="error_interval_invalid">Enter a number greater than 0</string>
+
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="value_empty">—</string>
+</resources>

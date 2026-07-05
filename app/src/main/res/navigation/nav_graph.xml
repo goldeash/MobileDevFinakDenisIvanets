@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/plantListFragment">
+
+    <fragment
+        android:id="@+id/plantListFragment"
+        android:name="com.example.examprojectdenisivanets.ui.PlantListFragment"
+        android:label="@string/title_plant_list">
+        <action
+            android:id="@+id/action_list_to_detail"
+            app:destination="@id/plantDetailFragment" />
+        <action
+            android:id="@+id/action_list_to_edit"
+            app:destination="@id/plantEditFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/plantDetailFragment"
+        android:name="com.example.examprojectdenisivanets.ui.PlantDetailFragment">
+        <argument
+            android:name="plantId"
+            app:argType="long" />
+        <action
+            android:id="@+id/action_detail_to_edit"
+            app:destination="@id/plantEditFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/plantEditFragment"
+        android:name="com.example.examprojectdenisivanets.ui.PlantEditFragment">
+        <argument
+            android:name="plantId"
+            app:argType="long"
+            android:defaultValue="-1L" />
+    </fragment>
+</navigation>
